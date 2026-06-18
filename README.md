@@ -1,16 +1,41 @@
 ## Hi there 👋
 
-<!--
-**praneeth14G/praneeth14G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Praneeth, a Computer Science student and developer.
 
-Here are some ideas to get you started:
+I enjoy building web applications, exploring AI/ML, and turning ideas into useful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is where I share my projects, experiments, and things I'm currently learning.
+
+---
+
+## Tools & Tech
+
+- Java, Python, C++, JavaScript
+- React, Tailwind CSS
+- Git, GitHub
+- Figma
+
+---
+
+## A Bit About Me
+
+- 🎓 CSE Student at SRM University AP
+- 💻 Interested in Frontend Development & AI
+- 🚀 Love building real-world projects
+- 📚 Always learning something new
+- ☕ Can spend hours debugging one bug
+
+---
+
+## Current Focus
+
+- React & Modern Web Development
+- Machine Learning
+- Data Structures & Algorithms
+
+---
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/praneeth-gadipudi-694aa6288/
+- Email: praneeth.g147@gmail.com
